@@ -1,0 +1,333 @@
+NIRWIZARD SOFTWARE LICENCE AGREEMENT
+Source-available, free to use, not redistributable.
+
+Version 1.0 — 9 September 2026
+Copyright (c) 2025-2026 Adam Emile Aske. All rights reserved.
+
+
+-------------------------------------------------------------------------------
+SUMMARY (not part of the agreement)
+-------------------------------------------------------------------------------
+
+In plain words, and without limiting or extending anything below:
+
+  You may       use NIRWizard for free, for any research, teaching or personal
+                purpose, on as many machines as you like, at a university, a
+                hospital or a company, and publish whatever results you get
+                from it.
+
+  You may       read the source code, build it yourself, check what it does,
+                and change your own copy.
+
+  You may not   redistribute it — not the binaries, not the source, not a
+                modified version, not under another name.
+
+  You may not   sell it, rent it, run it as a paid service for others, or put
+                it inside a product you sell. Ask; a commercial licence exists.
+
+  There is      no warranty. It is not a medical device. Do not use it to
+                diagnose or treat anyone.
+
+The binding terms follow.
+
+
+-------------------------------------------------------------------------------
+1. DEFINITIONS
+-------------------------------------------------------------------------------
+
+1.1  "Licensor" means Adam Emile Aske, the sole owner of the copyright in the
+     Software.
+
+1.2  "Software" means the computer program NIRWizard in any form, including its
+     Source Code, its compiled binaries, its bundled resources and data files,
+     its documentation, and any update or new version of it that Licensor makes
+     available to You under this Agreement.
+
+1.3  "Source Code" means the human-readable form of the Software, where
+     Licensor has made it available.
+
+1.4  "You" means the individual or legal entity exercising the rights granted
+     by this Agreement. Where You are an entity, "You" includes the entity and
+     all of its employees, students and members acting within their duties.
+
+1.5  "Permitted Use" means installing, running and using the Software for
+     research, scientific analysis, education, teaching, evaluation or private
+     study, including such use carried out inside a commercial organisation for
+     that organisation's own internal purposes.
+
+1.6  "Commercial Use" means any use outside the Permitted Use, and in
+     particular: (a) distributing, selling, licensing, renting, lending or
+     otherwise supplying the Software to any third party; (b) using the
+     Software to provide data-processing, analysis, consulting or other services
+     to a third party for a fee or other consideration; (c) incorporating the
+     Software, or any part of it, into a product or service that is sold,
+     licensed or otherwise commercially supplied; and (d) offering the Software
+     to third parties over a network, whether or not for a fee.
+
+1.7  "Third-Party Components" means software, data or other material owned by a
+     party other than Licensor that is distributed with, bundled into, or
+     invoked by the Software.
+
+
+-------------------------------------------------------------------------------
+2. GRANT OF LICENCE
+-------------------------------------------------------------------------------
+
+Subject to Your compliance with this Agreement, Licensor grants You a licence
+that is worldwide, royalty-free, non-exclusive, non-transferable and
+non-sublicensable, for the term set out in Section 12, to:
+
+2.1  Install and run the Software for Permitted Use, on any number of computers
+     that You own or control, or that are provided to You by Your institution
+     or employer;
+
+2.2  Make copies of the Software as reasonably required for installation,
+     backup and archival purposes;
+
+2.3  Access, read, compile and study the Source Code, in order to inspect,
+     verify, audit and understand what the Software computes;
+
+2.4  Modify the Source Code, and compile and run the modified Software, solely
+     for Your own Permitted Use; and
+
+2.5  Publish, present and otherwise make public any research results, figures,
+     analyses or scientific findings obtained by using the Software, without
+     restriction and without any obligation to Licensor other than the citation
+     request in Section 8.
+
+No rights are granted other than those expressly stated. Section 7 applies.
+
+
+-------------------------------------------------------------------------------
+3. RESTRICTIONS
+-------------------------------------------------------------------------------
+
+Except where a separate written agreement with Licensor permits it, or where
+mandatory law gives You a right that cannot be waived by contract, You must not:
+
+3.1  Distribute, publish, transmit, sell, sublicense, rent, lend, host, mirror,
+     fork publicly, or otherwise make available to any third party the
+     Software, the Source Code, any part of either, or any modified or derived
+     version of either, in any form;
+
+3.2  Make any Commercial Use of the Software;
+
+3.3  Remove, obscure or alter any copyright, licence, attribution, provenance or
+     version notice in the Software or in its output;
+
+3.4  Represent a modified version of the Software as being the Software, or use
+     the name "NIRWizard", Licensor's name, or any associated mark to endorse,
+     promote or name a derived or competing work, without prior written
+     permission;
+
+3.5  Use the Software to develop a product or service that competes with the
+     Software; or
+
+3.6  Circumvent or disable any licence, activation or usage-reporting mechanism
+     the Software contains.
+
+For the avoidance of doubt, Section 3.1 does not restrict Your right under
+Section 2.5 to publish research results, nor Your right to describe, review,
+critique or benchmark the Software, nor Your right to quote short excerpts of
+the Source Code for the purposes of scientific discussion, review, teaching or
+citation.
+
+
+-------------------------------------------------------------------------------
+4. COMMERCIAL LICENSING
+-------------------------------------------------------------------------------
+
+Commercial Use requires a separate written licence from Licensor. Licensor
+grants such licences on request, and enquiries are welcome. Contact details are
+in Section 15.
+
+
+-------------------------------------------------------------------------------
+5. FEEDBACK AND CONTRIBUTIONS
+-------------------------------------------------------------------------------
+
+5.1  You are under no obligation to provide feedback, bug reports or code.
+
+5.2  If You do choose to send Licensor a modification, patch, correction,
+     translation or other contribution to the Software, You grant Licensor a
+     perpetual, worldwide, royalty-free, irrevocable, sublicensable licence to
+     use, reproduce, modify, distribute and otherwise exploit that contribution
+     as part of the Software or otherwise, under any licence terms Licensor
+     chooses. You confirm that You have the right to grant that licence.
+
+5.3  Section 5.2 does not transfer ownership of Your contribution to Licensor,
+     and You remain free to use Your own contribution for any purpose.
+
+
+-------------------------------------------------------------------------------
+6. THIRD-PARTY COMPONENTS AND EXTERNAL TOOLS
+-------------------------------------------------------------------------------
+
+6.1  The Software incorporates Third-Party Components that are licensed to You
+     by their respective owners under their own terms, not under this
+     Agreement. Where such terms conflict with this Agreement in respect of
+     those components, their terms prevail for those components. A list of
+     Third-Party Components and their licences is distributed with the Software
+     where required.
+
+6.2  The Software can invoke external programs that it does not distribute —
+     including but not limited to Docker, FreeSurfer, Monte Carlo eXtreme
+     (MCX), Python and the Cedalion and MNE packages. Those programs are
+     separate works, run as separate processes, are obtained by You from their
+     own sources, and are governed solely by their own licences. It is Your
+     responsibility to obtain them lawfully and to comply with their terms,
+     including any licence registration they require.
+
+6.3  Anatomical templates, atlases, coordinate tables and other reference data
+     bundled with the Software may carry their own terms of use and citation
+     requirements. Where they do, those terms apply to that data and are
+     reproduced or referenced in the accompanying notices.
+
+
+-------------------------------------------------------------------------------
+7. OWNERSHIP AND RESERVATION OF RIGHTS
+-------------------------------------------------------------------------------
+
+7.1  The Software is licensed to You, not sold. Licensor retains all right,
+     title and interest in and to the Software, including all intellectual
+     property rights in it.
+
+7.2  Making the Source Code readable does not place it in the public domain, does
+     not make it open-source software, and does not grant any right beyond
+     those expressly stated in Section 2.
+
+7.3  You own the data You process and the results You produce. Licensor claims
+     no right in either.
+
+
+-------------------------------------------------------------------------------
+8. CITATION
+-------------------------------------------------------------------------------
+
+If the Software contributes to work You publish, Licensor requests — but does
+not require as a condition of this Agreement — that You cite it. The current
+citation, including its persistent identifier, is given in the CITATION.cff file
+distributed with the Software and on the project website.
+
+
+-------------------------------------------------------------------------------
+9. NO WARRANTY
+-------------------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, WHETHER EXPRESS, IMPLIED OR STATUTORY. TO THE FULLEST EXTENT PERMITTED BY
+APPLICABLE LAW, LICENSOR DISCLAIMS ALL WARRANTIES, INCLUDING ANY IMPLIED
+WARRANTY OF MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR
+PURPOSE, ACCURACY, AND NON-INFRINGEMENT.
+
+WITHOUT LIMITING THE FOREGOING, LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL
+BE ERROR-FREE OR UNINTERRUPTED, THAT ITS NUMERICAL OUTPUT IS CORRECT, THAT IT
+AGREES WITH ANY OTHER SOFTWARE, OR THAT IT IS FIT FOR ANY SCIENTIFIC OR CLINICAL
+PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR VALIDATING ANY RESULT BEFORE RELYING ON
+IT, AND FOR THE SCIENTIFIC CONCLUSIONS YOU DRAW FROM IT.
+
+The Software's accompanying documentation states which parts of its methods have
+been validated and which have not. You are responsible for reading it.
+
+
+-------------------------------------------------------------------------------
+10. LIMITATION OF LIABILITY
+-------------------------------------------------------------------------------
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR SHALL NOT BE LIABLE
+FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE
+DAMAGES, NOR FOR ANY LOSS OF PROFIT, REVENUE, DATA, RESEARCH RESULTS, PUBLICATION
+OPPORTUNITY, GOODWILL OR ANTICIPATED SAVINGS, ARISING OUT OF OR IN CONNECTION
+WITH THIS AGREEMENT OR THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF
+LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+LICENSOR'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE
+GREATER OF (A) THE AMOUNT YOU PAID LICENSOR FOR THE SOFTWARE IN THE TWELVE
+MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM, AND (B) ONE HUNDRED
+NORWEGIAN KRONER (NOK 100).
+
+Nothing in this Agreement excludes or limits liability for death or personal
+injury caused by negligence, for fraud or fraudulent misrepresentation, or for
+any other liability that cannot lawfully be excluded or limited.
+
+
+-------------------------------------------------------------------------------
+11. NOT A MEDICAL DEVICE
+-------------------------------------------------------------------------------
+
+The Software is a research instrument. It is not a medical device, has not been
+approved, cleared, certified or CE-marked by any regulatory authority, and must
+not be used for the diagnosis, prevention, monitoring, prediction, prognosis,
+treatment or alleviation of disease, injury or disability, nor for any other
+clinical decision affecting a patient.
+
+You are solely responsible for obtaining any ethical approval, informed consent,
+data-protection basis and regulatory permission required for Your use of the
+Software and of the data You process with it.
+
+
+-------------------------------------------------------------------------------
+12. TERM AND TERMINATION
+-------------------------------------------------------------------------------
+
+12.1 This Agreement takes effect when You first download, install, copy or use
+     the Software, and continues until terminated.
+
+12.2 It terminates automatically and immediately if You breach any of its terms.
+     If the breach is capable of remedy and You remedy it within thirty (30)
+     days of becoming aware of it, and the breach was not wilful, the licence is
+     reinstated.
+
+12.3 You may terminate at any time by ceasing all use of the Software and
+     destroying all copies in Your possession.
+
+12.4 On termination, the rights granted in Section 2 end and You must stop using
+     the Software and delete all copies. Sections 1, 5.2, 7, 9, 10, 11, 13 and
+     14 survive termination. Results You lawfully produced before termination
+     remain Yours, and Section 2.5 continues to apply to them.
+
+
+-------------------------------------------------------------------------------
+13. GOVERNING LAW AND VENUE
+-------------------------------------------------------------------------------
+
+This Agreement is governed by the laws of Norway, without regard to its
+conflict-of-laws rules. The United Nations Convention on Contracts for the
+International Sale of Goods does not apply. The courts of Norway have exclusive
+jurisdiction, with Oslo District Court (Oslo tingrett) as the agreed venue,
+save that this does not deprive a consumer of the protection of mandatory rules
+of the law of their country of residence.
+
+
+-------------------------------------------------------------------------------
+14. GENERAL
+-------------------------------------------------------------------------------
+
+14.1 This Agreement is the entire agreement between You and Licensor concerning
+     the Software, and replaces any prior understanding about it.
+
+14.2 If any provision is held invalid or unenforceable, it is modified to the
+     minimum extent necessary to make it enforceable, or severed if it cannot
+     be, and the remaining provisions continue in full force.
+
+14.3 Licensor's failure to enforce a provision is not a waiver of it.
+
+14.4 You may not assign or transfer this Agreement without Licensor's prior
+     written consent. Licensor may assign it as part of a transfer of the
+     Software or of Licensor's business or research activity.
+
+14.5 Licensor may issue future versions of the Software under different terms.
+     A new version's terms apply only to that version. The terms You accepted
+     for a version You already hold continue to apply to that version.
+
+
+-------------------------------------------------------------------------------
+15. CONTACT
+-------------------------------------------------------------------------------
+
+Adam Emile Aske
+adamaske123@gmail.com
+https://github.com/adamaske/nirwizard-open
+
+Commercial licences, redistribution requests, institutional agreements and
+questions about the scope of this licence: contact the address above.
